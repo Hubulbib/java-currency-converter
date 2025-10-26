@@ -2,6 +2,7 @@ package org.example;
 
 public class Main {
     public static void main(String[] args) {
-        System.out.print("Hello! Currency Converter is starting...");
+        Converter converter = new Converter();
+        System.out.printf("%f $", converter.convert(1000));
     }
 }
